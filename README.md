@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on an Pooch Palace Management System, an Amazon E-commerce Exploratory Data Analysis (EDA), <br>⚡+ ConceptBridge (AI Study Assistant) at AWS CloudHacks hosted by AI @ UCI!<br>🤝 I’m looking for help with AI/ML and Computer Vision. <br>🌱 I’m currently learning Algorithm Design, Front-end, Data Analysis, and Machine Learning. 
+🔭 I’m currently working on Fablix, a Valentines Landing Page, and a health and fitness app called NutriLife <br>🤝 I’m looking for help with system and database design, front end, and machine learning. <br>🌱 I’m currently learning Algorithm Design, System design with databases, Search Engines, and more...
 
 
 ## 🌐 Socials:
