@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Fablix, a Valentines Landing Page, and a health and fitness app called NutriLife <br>🤝 I’m looking for help with system and database design, front end, and machine learning. <br>🌱 I’m currently learning Algorithm Design, System design with databases, Search Engines, and more...
+🔭 I’m currently working on Polybot (a trading bot for Polymarket), a personal executive AI assistant, and more... <br>🤝 I’m looking for help with system and database design, front end, and machine learning. <br>🌱 I’m currently learning Algorithm Design, System design with databases, Search Engines, and more...
 
 
 ## 🌐 Socials:
