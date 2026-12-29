@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Ripprz, an end-to-end Pokemon card business: storefront, inventory, payments, fulfillment, internal tools, and an iOS app. <br>💼 2x SWE Intern @ Microsoft (Summer 2025 & Summer 2026) <br>🎓 Business Information Management with a minor in Statistics, UC Irvine <br>🤝 I’m looking for help with system and database design, front end, and machine learning. <br>🌱 I’m currently learning Algorithm Design, System design with databases, Search Engines, and more...
+🔭 I’m currently working on Ripprz, an end-to-end Pokemon card business: storefront, inventory, payments, fulfillment, internal tools, and an iOS app. <br>💼 2x SWE Intern @ Microsoft (Summer 2025 & Summer 2026) <br>🎓 Business Information Management with a minor in Statistics, UC Irvine <br>🤝 I’m looking for help with system and database design, front end, and machine learning. <br>🌱 I’m currently learning statistical methods, machine learning, and orchestrating agents.
 
 ## 🚀 Projects:
 - [AI Personal Secretary](https://github.com/FelixHAUD/michelles-personal-secretary): reads Google Calendar and Canvas, plans reminders with Gemini, and sends them to Discord
